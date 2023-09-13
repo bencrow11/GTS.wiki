@@ -60,6 +60,8 @@
 - ``listing_bought_item`` - Message sent to the seller when their Item has been bought.
 
 # Placeholders
+Please note that not all placeholders are valid for each message. For example, you can't use a pokemon placeholder in an item listing message.
+
 - ``{pokemon}`` - The Pokemon of the listing.
 - ``{item}`` - The Item of the listing.
 - ``{seller}`` - The seller of the listing.
