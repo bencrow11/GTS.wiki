@@ -20,7 +20,20 @@
   "item_amount_is_zero": "§cListing amount can not be zero!",
   "reload_message": "§2Reloaded Configs!",
   "insufficient_funds": "§cYou do not have enough money to purchase this listing!",
-  "listing_bought": "§2Your {listing} has been bought by {buyer}"
+  "listing_bought": "§2Your {listing} has been bought by {buyer}",
+  "item_listing_display": "cobblemon:assault_vest",
+  "pokemon_listing_display": "cobblemon:poke_ball",
+  "manage_listing_display": "cobblemon:sachet",
+  "expired_listing_display": "cobblemon:link_cable",
+  "next_page_display": "minecraft:arrow",
+  "previous_page_display": "cobblemon:poison_barb",
+  "filler_item": "minecraft:white_stained_glass_pane",
+  "purchase_button": "minecraft:green_stained_glass_pane",
+  "cancel_button": "minecraft:red_stained_glass_pane",
+  "remove_listing_button": "minecraft:orange_stained_glass_pane",
+  "sort_price_button": "minecraft:gold_nugget",
+  "sort_newest_button": "minecraft:clock",
+  "sort_name_button": "minecraft:oak_sign"
 }
 ```
 
@@ -44,6 +57,19 @@
 - ``reload_message`` - Message sent if the reload command was successful.
 - ``insufficient_funds`` - Message sent to the player when they try to buy a listing that they can't afford.
 - ``listing_bought`` - Message sent to the seller when their listing has been bought.
+- ``item_listing_display`` - The material for the "Item Listings" button in the UI.
+- ``pokemon_listing_display`` - The material for the "Pokemon Listings" button in the UI.
+- ``manage_listing_display`` - The material for the "Manage Listings" button in the UI.
+- ``expired_listing_display`` - The material for the "Expired Listings" button in the UI.
+- ``next_page_display`` - The material for the "Next Page" button in the UI.
+- ``previous_page_display`` - The material for the "Previous Page" button in the UI.
+- ``filler_item`` - The material for the filler item in the UI.
+- ``purchase_button`` - The material for the purchase button on listings in the UI.
+- ``cancel_button`` - The material for the cancel button on listings in the UI.
+- ``remove_listing_button`` - The material for the remove button on listings in the UI.
+- ``sort_price_button`` - The material for the "Sort by price" button in the UI.
+- ``sort_newest_button`` - The material for the "Sort by newest" button in the UI.
+- ``sort_name_button`` - The material for the "Sort by name" button in the UI.
 
 # Placeholders
 Please note that not all placeholders are valid for each message. For example, you can't use a buyer placeholder in a listing message.
