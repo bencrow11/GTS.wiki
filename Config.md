@@ -2,41 +2,53 @@
 
 ```
 {
-  "max_listings_per_player": 8,
-  "listing_duration": 72,
-  "min_price_1_IV": 10000.0,
-  "min_price_2_IV": 20000.0,
-  "min_price_3_IV": 30000.0,
-  "min_price_4_IV": 40000.0,
-  "min_price_5_IV": 50000.0,
-  "min_price_6_IV": 60000.0,
-  "min_price_HA": 50000.0,
-  "maximum_price": 1000000.0,
-  "min_item_prices": [
+  "version": "2.0.0",
+  "broadcastListings": true,
+  "enablePermissionNodes": true,
+  "maxListingsPerPlayer": 8,
+  "listingDuration": 72,
+  "minPrice1IV": 10000,
+  "minPrice2IV": 20000,
+  "minPrice3IV": 30000,
+  "minPrice4IV": 40000,
+  "minPrice5IV": 50000,
+  "minPrice6IV": 60000,
+  "minPriceHA": 50000,
+  "minPriceLegendary": 50000,
+  "minPriceUltrabeast": 30000,
+  "maximumPrice": 1000000,
+  "customItemPrices": [
     {
       "item_name": "cobblemon:assault_vest",
       "min_price": 10000.0
     }
   ],
-  "banned_items": [
+  "bannedItems": [
     "cobblemon:lucky_egg"
+  ],
+  "bannedPokemon": [
+    "magikarp"
   ]
 }
 ```
 
 # Config Settings
 
-- **max_listings_per_player** - ``integer`` - The maximum amount of listings a player can have.
-- **listing_duration** - ``integer`` - The time, in hours, a listing should last for.
-- **min_price_1_IV** - ``float`` - The minimum price a Pokemon that has 1 stat with 31 IVs should be listed for.
-- **min_price_2_IV** - ``float`` - The minimum price a Pokemon that has 2 stats with 31 IVs should be listed for.
-- **min_price_3_IV** - ``float`` - The minimum price a Pokemon that has 3 stats with 31 IVs should be listed for.
-- **min_price_4_IV** - ``float`` - The minimum price a Pokemon that has 4 stats with 31 IVs should be listed for.
-- **min_price_5_IV** - ``float`` - The minimum price a Pokemon that has 5 stats with 31 IVs should be listed for.
-- **min_price_6_IV** - ``float`` - The minimum price a Pokemon that has 6 stats with 31 IVs should be listed for.
-- **min_price_HA** - ``float`` - The minimum price a Pokemon that has a Hidden Ability should be listed for.
-- **maximum_price** - ``float`` - The maximum price a listing can be listed at.
-- **min_item_prices** - ``list`` - A list of items with their minimum prices. Each item must have:
-  - **item_name** - ``string`` - The id of the item.
-  - **min_price** - ``double`` - The minimum price that item can be listed for.
-- **banned_items** - ``list of strings`` - The id's of the items that should not be allowed to be listed.
+- **version** - ``String`` - The file version, this should not be touched.
+- **broadcastListings** - ``boolean``- should listing events be sent in chat.
+- **enablePermissionNodes** - ``boolean`` - Should user commands ignore permission nodes.
+- **maxListingsPerPlayer** - ``integer`` - The number of listings a player can have at once.
+- **listingDuration** - ``integer`` - The duration, in hours, that a listing should last, setting this to -1 will remove listing timers.
+- **minPrice1IV** - ``double`` - The minimum price for a pokemon with one full stat (31 IVs).
+- **minPrice2IV** - ``double`` - The minimum price for a pokemon with two full stats (31 IVs).
+- **minPrice3IV** - ``double`` - The minimum price for a pokemon with three full stats (31 IVs).
+- **minPrice4IV** - ``double`` - The minimum price for a pokemon with four full stats (31 IVs).
+- **minPrice5IV** - ``double`` - The minimum price for a pokemon with five full stats (31 IVs).
+- **minPrice6IV** - ``double`` - The minimum price for a pokemon with six full stats (31 IVs).
+- **minPriceHA** - ``double`` - The minimum price for a pokemon with a hidden ability.
+- **minPriceLegendary** - ``double`` - The minimum price of legendary pokemon.
+- **minPriceUltrabeast** - ``double`` - The minimum price of ultrabeast pokemon.
+- **maximumPrice** - ``double`` - The maximum possible value a listing can be sold at.
+- **customItemPrices** - ``list`` - A list of item IDs and their minimum prices.
+- **bannedItems** - ``list`` - A list of items that should not be allowed to be listed.
+- **bannedPokemon** - ``list`` - A list of pokemon that should not be allowed to be listed.
