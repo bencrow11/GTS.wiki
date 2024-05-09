@@ -73,3 +73,12 @@
 **Description** ``Reloads GTS``
 
 ***
+## Debug
+
+**Usage** ``/gts debug``
+
+**Permission** ``cobblemon.gts.debug``
+
+**Description** ``Toggles debug mode (Sets all new listings to a 1 minute timer)``
+
+***
