@@ -20,6 +20,16 @@
 
 ***
 
+## Search
+
+**Usage** ``/gts search <query>``
+
+**Permission** ``cobblemon.gts.user``
+
+**Description** ``Searches GTS for the given query``
+
+***
+
 ## Manage
 
 **Usage** ``/gts manage``
@@ -59,6 +69,16 @@
 **Permission** ``cobblemon.gts.manage``
 
 **Description** ``Opens the GTS menu (Shows remove on all listings)``
+
+***
+
+## Timeout
+
+**Usage** ``/gts timeout <player> <time> <amount>``
+
+**Permission** ``cobblemon.gts.timeout``
+
+**Description** ``Prevents a player from adding new listings for the given amount of time``
 
 ***
 
