@@ -2,21 +2,26 @@
 
 ```
 {
-  "version": "2.0.0",
+  "version": "2.1",
   "broadcastListings": true,
   "enablePermissionNodes": true,
   "maxListingsPerPlayer": 8,
   "listingDuration": 72,
-  "minPrice1IV": 10000,
-  "minPrice2IV": 20000,
-  "minPrice3IV": 30000,
-  "minPrice4IV": 40000,
-  "minPrice5IV": 50000,
-  "minPrice6IV": 60000,
-  "minPriceHA": 50000,
-  "minPriceLegendary": 50000,
-  "minPriceUltrabeast": 30000,
-  "maximumPrice": 1000000,
+  "discord": {
+    "useWebhooks": false,
+    "url": "WEBHOOK_URL"
+  },
+  "showBreedable": false,
+  "minPrice1IV": 10000.0,
+  "minPrice2IV": 20000.0,
+  "minPrice3IV": 30000.0,
+  "minPrice4IV": 40000.0,
+  "minPrice5IV": 50000.0,
+  "minPrice6IV": 60000.0,
+  "minPriceHA": 50000.0,
+  "minPriceLegendary": 50000.0,
+  "minPriceUltrabeast": 30000.0,
+  "maximumPrice": 1000000.0,
   "customItemPrices": [
     {
       "item_name": "cobblemon:assault_vest",
@@ -39,6 +44,8 @@
 - **enablePermissionNodes** - ``boolean`` - Should user commands ignore permission nodes.
 - **maxListingsPerPlayer** - ``integer`` - The number of listings a player can have at once.
 - **listingDuration** - ``integer`` - The duration, in hours, that a listing should last, setting this to -1 will remove listing timers.
+- **discord** - Discord webhook settings.
+- **showBreedable** - ``boolean`` - Should GTS show if the Pokemon is breedable or not.
 - **minPrice1IV** - ``double`` - The minimum price for a pokemon with one full stat (31 IVs).
 - **minPrice2IV** - ``double`` - The minimum price for a pokemon with two full stats (31 IVs).
 - **minPrice3IV** - ``double`` - The minimum price for a pokemon with three full stats (31 IVs).
