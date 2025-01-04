@@ -4,7 +4,7 @@
 
 **Usage** ``/gts``
 
-**Permission** ``cobblemon.gts.user``
+**Permission** ``gts.user.base``
 
 **Description** ``Opens the GTS menu``
 
@@ -14,7 +14,7 @@
 
 **Usage** ``/gts sell <pokemon/item>``
 
-**Permission** ``cobblemon.gts.user``
+**Permission** ``gts.user.sell``
 
 **Description** ``Lists a Pokemon or Item to the GTS``
 
@@ -24,7 +24,7 @@
 
 **Usage** ``/gts search <query>``
 
-**Permission** ``cobblemon.gts.user``
+**Permission** ``gts.user.search``
 
 **Description** ``Searches GTS for the given query``
 
@@ -34,7 +34,7 @@
 
 **Usage** ``/gts manage``
 
-**Permission** ``cobblemon.gts.user``
+**Permission** ``gts.user.manage``
 
 **Description** ``Opens the manage menu``
 
@@ -44,7 +44,7 @@
 
 **Usage** ``/gts expired``
 
-**Permission** ``cobblemon.gts.user``
+**Permission** ``gts.user.expired``
 
 **Description** ``Opens the expired menu``
 
@@ -54,9 +54,19 @@
 
 **Usage** ``/gts history``
 
-**Permission** ``cobblemon.gts.user``
+**Permission** ``gts.user.history``
 
 **Description** ``Opens the history menu``
+
+***
+
+## Get Price
+
+**Usage** ``/gts getprice [slot]``
+
+**Permission** ``gts.user.price``
+
+**Description** ``Gets the average price of the specified Pokemon / item``
 
 ***
 
@@ -66,7 +76,7 @@
 
 **Usage** ``/gts``
 
-**Permission** ``cobblemon.gts.manage``
+**Permission** ``gts.moderation.remove``
 
 **Description** ``Opens the GTS menu (Shows remove on all listings)``
 
@@ -76,7 +86,7 @@
 
 **Usage** ``/gts timeout <player> <time> <amount>``
 
-**Permission** ``cobblemon.gts.timeout``
+**Permission** ``gts.moderation.timeout``
 
 **Description** ``Prevents a player from adding new listings for the given amount of time``
 
@@ -88,17 +98,28 @@
 
 **Usage** ``/gts reload``
 
-**Permission** ``cobblemon.gts.reload``
+**Permission** ``gts.admin.reload``
 
 **Description** ``Reloads GTS``
 
 ***
+
 ## Debug
 
 **Usage** ``/gts debug``
 
-**Permission** ``cobblemon.gts.debug``
+**Permission** ``gts.admin.debug``
 
 **Description** ``Toggles debug mode (Sets all new listings to a 1 minute timer)``
+
+***
+
+## Save Item
+
+**Usage** ``/gts saveitem``
+
+**Permission** ``gts.admin.saveitem``
+
+**Description** ``Saves the item in hand to item.json``
 
 ***
