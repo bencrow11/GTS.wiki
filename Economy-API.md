@@ -18,13 +18,6 @@ public class MyEconomyBridge implements GtsEconomy {
       // Your code goes here.
       return true;
    }
-
-   @Override
-   public boolean transfer(UUID sender, UUID receiver, double amount) {
-      // Your code goes here.
-      return true;
-   }
-
 }
 ```
 
