@@ -3,21 +3,19 @@
 GTS has an interface that is used for transactions. You need to implement this and it's functions using your chosen economy mod:
 
 ```java
-import org.pokesplash.gts.api.economy.GtsEconomy;
+package org.pokesplash.gts.api.economy;
 
-public class MyEconomyBridge implements GtsEconomy {
+import java.util.UUID;
 
-   @Override
-   public boolean add(UUID player, double amount) {
-      // Your code goes here.
-      return true;
-   }
+/**
+ * Interface used for GTS to interact with an economy mod.
+ */
+public interface GtsEconomy {
+    boolean add(UUID player, double amount);
 
-   @override
-   public boolean remove(UUID player, double amount) {
-      // Your code goes here.
-      return true;
-   }
+    boolean remove(UUID player, double amount);
+
+    double balance(UUID player);
 }
 ```
 
